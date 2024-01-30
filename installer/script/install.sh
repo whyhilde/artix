@@ -99,8 +99,8 @@ base() {
 }
 
 
-chroot() {
-  ln -sf /usr/share/zoneinfo/$TIMEZONE
+schroot() {
+  ln -sf /usr/share/zoneinfo/$TIMEZONE /etc/localtime
   hwclock --systohc
 
   sed -i "s/#$LOCALE/$LOCALE/" /etc/locale.gen
@@ -126,7 +126,7 @@ chroot() {
 
 case "$1" in
   "--chroot")
-    chroot
+    schroot
     ;;
   "--base")
     base
