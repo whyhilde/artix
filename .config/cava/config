@@ -1,0 +1,23 @@
+[general]
+method = pulse
+bar_spacing = 1
+bar_width = 2
+
+
+[input]
+method = pulse
+source = auto
+
+
+[color]
+gradient = 0
+color = #cdd6f4
+
+
+[smoothing]
+integral = 77
+noise_reduction = 77
+
+
+[eq]
+autobars = 1
