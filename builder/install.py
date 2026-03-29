@@ -19,7 +19,7 @@ def main():
             if options[0]:
                 Init.update_database()
 
-            Init.install_aur_helper()
+            # Init.install_aur_helper()
 
             if options[1]:
                 Software.install_all_packages()

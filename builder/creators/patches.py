@@ -7,17 +7,18 @@ import subprocess
 import os
 import sys
 import getpass
+from pathlib import Path
 
 
 class Patches:
     @staticmethod
     def setup_all_patches():
-        Patches.change_shell()
-        Patches.setup_autologin()
+        # Patches.change_shell()
+        # Patches.setup_autologin()
         Patches.configure_opendoas()
-        Patches.set_scripts_permissions()
-        Patches.create_default_folders()
-        Patches.set_theme_for_btop()
+        # Patches.set_scripts_permissions()
+        # Patches.create_default_folders()
+        # Patches.set_theme_for_btop()
 
     @staticmethod
     def change_shell():
@@ -147,7 +148,7 @@ ExecStart=-/usr/bin/agetty --autologin {username} --noclear %I $TERM"""
                 "~/Desktop",
             ]
             for folder in default_folders:
-                subprocess.run(["mkdir", "-p", folder], check=True)
+                subprocess.run(["mkdir", "-p", folder], check=True, shell=True)
             print(
                 f"{Cols.INFO}[+] The default folders were created successfully.{Cols.END}"
             )

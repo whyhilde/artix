@@ -1,32 +1,32 @@
 # syntax highlighting colors
-set -g fish_color_normal cdd6f4
-set -g fish_color_command 89b4fa
-set -g fish_color_param f2cdcd
-set -g fish_color_keyword cba6f7
-set -g fish_color_quote a6e3a1
-set -g fish_color_redirection f5c2e7
-set -g fish_color_end fab387
-set -g fish_color_comment 7f849c
-set -g fish_color_error f38ba8
-set -g fish_color_gray 6c7086
-set -g fish_color_selection --background=313244
-set -g fish_color_search_match --background=313244
-set -g fish_color_option a6e3a1
-set -g fish_color_operator f5c2e7
-set -g fish_color_escape eba0ac
-set -g fish_color_autosuggestion 6c7086
-set -g fish_color_cancel f38ba8
+# set -g fish_color_normal cdd6f4
+# set -g fish_color_command 89b4fa
+# set -g fish_color_param f2cdcd
+# set -g fish_color_keyword cba6f7
+# set -g fish_color_quote a6e3a1
+# set -g fish_color_redirection f5c2e7
+# set -g fish_color_end fab387
+# set -g fish_color_comment 7f849c
+# set -g fish_color_error f38ba8
+# set -g fish_color_gray 6c7086
+# set -g fish_color_selection --background=313244
+# set -g fish_color_search_match --background=313244
+# set -g fish_color_option a6e3a1
+# set -g fish_color_operator f5c2e7
+# set -g fish_color_escape eba0ac
+# set -g fish_color_autosuggestion 6c7086
+# set -g fish_color_cancel f38ba8
 
 
 # completion pager colors
-set -g fish_pager_color_progress 6c7086
-set -g fish_pager_color_prefix 89b4fa
-set -g fish_pager_color_completion cdd6f4
-set -g fish_pager_color_description 6c7086
+# set -g fish_pager_color_progress 6c7086
+# set -g fish_pager_color_prefix 89b4fa
+# set -g fish_pager_color_completion cdd6f4
+# set -g fish_pager_color_description 6c7086
 
 
 # history
-set -g fish_history "main"
+# set -g fish_history "main"
 
 
 # shell integrations
@@ -46,6 +46,7 @@ alias ls "eza --color --icons --group-directories-first --no-quotes"
 alias ll "eza -la --group-directories-first --color --icons --git --no-filesize --time-style \"+%d %b %Y\" --no-quotes"
 alias cat "bat --theme catppuccin --color always --style full"
 alias hs "history | rg"
+alias ff "fastfetch"
 alias n "nvim"
 alias dn "doas nvim"
 alias c "clear"
@@ -60,7 +61,7 @@ set -gx _ZO_FZF_OPTS "--style full --smart-case --no-separator --height 50% --re
 
 
 # fetches
-source ~/.config/fastfetch/fetches.fish
+# source ~/.config/fastfetch/fetches.fish
 
 
 # greeting

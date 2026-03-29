@@ -1,0 +1,65 @@
+{
+  "logo": {
+    "source": "arch_small",
+    "color": {
+      "1": "yellow",
+      "2": "yellow",
+    },
+    "padding": {
+      "left": 0,
+      "top": 0,
+      "bottom": 0,
+      "right": 3,
+    },
+  },
+  "display": {
+    "separator": "  ",
+    "color": {
+      "keys": "yellow",
+    },
+    "size": {
+      "maxPrefix": "MB",
+      "ndigits": 0,
+      "binaryPrefix": "jedec",
+      "spaceBeforeUnit": "always",
+    },
+  },
+  "modules": [
+    {
+      "type": "title",
+      "color": {
+        "user": "red",
+        "at": "white",
+        "host": "red",
+      },
+    },
+    {
+      "type": "os",
+      "format": "{pretty-name}",
+      "key": "OS:    ",
+    },
+    {
+      "type": "kernel",
+      "format": "{release}",
+      "key": "KERNEL:",
+    },
+    {
+      "type": "uptime",
+      "key": "UPTIME:",
+    },
+    {
+      "type": "wm",
+      "key": "WM:    ",
+      "format": "{pretty-name}",
+    },
+    {
+      "type": "packages",
+      "key": "PKGS:  ",
+    },
+    {
+      "type": "memory",
+      "key": "MEMORY:",
+      "format": "{used} / {total}",
+    },
+  ],
+}

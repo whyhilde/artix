@@ -51,12 +51,14 @@ class Init:
             subprocess.run(
                 ["sudo", "git", "clone", "https://aur.archlinux.org/yay.git", "/tmp/"],
                 check=True,
+                shell=True,
             )
 
             print(":: Building yay...")
             subprocess.run(
                 ["cd", "/tmp/yay", "&&", "makepkg", "-si", "--noconfirm"],
                 check=True,
+                shell=True,
             )
 
             print(f"{Cols.INFO}[+] yay has been successfully installed.{Cols.END}")

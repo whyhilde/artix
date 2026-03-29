@@ -13,6 +13,7 @@ return {
     require("languages.go").lsp()
     require("languages.lua").lsp()
     require("languages.python").lsp()
+    require("languages.bash")
 
 
     require("configs.diagnostics")
